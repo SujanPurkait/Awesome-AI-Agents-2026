@@ -77,6 +77,7 @@ A curated list of the best AI agent frameworks, coding agents, browser agents, a
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — Open-source framework for building and managing autonomous agents.
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous agent that conducts deep research and writes reports.
 - [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) — Let LLMs run code on your computer through natural language.
+- [Orkas](https://github.com/Orkas-AI/Orkas) — Local-first desktop app where a Commander coordinates specialist agents to turn a project goal and its files into research briefs and editable documents.
 
 ## Multi-Agent Systems
 
